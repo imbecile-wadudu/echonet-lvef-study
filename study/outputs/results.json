@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "videos": 300,
+    "videos_with_usable_beats": 297,
+    "beats_detected": 908,
+    "beats_used": 908,
+    "beats_per_video_median": 3.0
+  },
+  "segmentation": {
+    "dice_ED_mean": 0.9239065965034814,
+    "dice_ED_sd": 0.034663349530098815,
+    "dice_ED_ci": [
+      0.92000300854925,
+      0.9275318197307801
+    ],
+    "dice_ES_mean": 0.8966751241969075,
+    "dice_ES_sd": 0.059951283843500736,
+    "dice_ES_ci": [
+      0.8899020294887124,
+      0.9031088389163232
+    ]
+  },
+  "phase_timing": {
+    "es_err": {
+      "median_frames": 3.0,
+      "IQR": [
+        1.0,
+        5.0
+      ],
+      "within_2_frames": 0.48333333333333334,
+      "median_ms": 60.0
+    },
+    "ed_err": {
+      "median_frames": 2.0,
+      "IQR": [
+        1.0,
+        4.0
+      ],
+      "within_2_frames": 0.5387205387205387,
+      "median_ms": 40.0
+    },
+    "no_cycle_found_frac": 0.0
+  },
+  "variability": {
+    "var_between_videos": 870.0491671861934,
+    "var_within_video": 220.89822011944878,
+    "ICC_beats": 0.7975170730597647,
+    "sv_cv_median": 9.744158865335093,
+    "sv_cv_iqr": [
+      5.024688175141461,
+      20.103492699226134
+    ],
+    "n_videos_cv": 253,
+    "spearman_svcv_vs_rrcv": 0.561204200628563,
+    "spearman_p": 2.147954123534369e-22
+  },
+  "n_test_videos": 300
+}

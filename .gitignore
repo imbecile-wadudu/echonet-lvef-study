@@ -1,0 +1,33 @@
+# environments / deps
+backend/venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# data (7.5 GB, EchoNet-Dynamic: obtain from Stanford AIMI and place under dataset/)
+dataset/
+
+
+# scratch
+temp_uploads/
+backend/temp_uploads/
+*.err
+*.log
+study/outputs/*.err
+
+# local tooling
+.claude/
+frontend/dist/
+frontend/.env.local
+
+# Model checkpoints and individual-video study outputs
+*.pt
+study/outputs/curves/
+study/outputs/figs/
+study/outputs/test_videos.csv
+study/outputs/calibration_val.csv
+study/outputs/noise_floor.csv
+study/outputs/tables/phase_detection_errors.csv
+study/outputs/tables/seg_metrics.csv
+deliverables/*.docx

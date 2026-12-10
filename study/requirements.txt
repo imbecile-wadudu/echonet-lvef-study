@@ -1,0 +1,11 @@
+torch
+torchvision
+opencv-python
+numpy
+scipy
+pandas
+scikit-image
+matplotlib
+python-docx
+fvcore
+psutil

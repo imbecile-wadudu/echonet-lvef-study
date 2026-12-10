@@ -1,0 +1,10 @@
+{
+  "n_beats": 3.0,
+  "sv_cv_base": 8.528932498650454,
+  "noise_sv_cv": 8.875225344124958,
+  "noise_mean_abs_beat_sv_change_mL": 0.26561080742953835,
+  "shift_sv_cv": 8.471300609375657,
+  "shift_mean_abs_beat_sv_change_mL": 1.481559298478618,
+  "gain_sv_cv": 9.182387999053066,
+  "gain_mean_abs_beat_sv_change_mL": 0.40656827724206457
+}
